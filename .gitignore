@@ -1,4 +1,5 @@
 node_modules
 vendor
 includes/.env
-.DS_store
+.DS_Store
+**/.DS_Store
