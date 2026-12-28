@@ -36,3 +36,16 @@ function isAdmin() : void {
         header('Location: /');
     }
 }
+
+function isDemoAccount(): bool
+{
+    if (!isset($_SESSION['email'])) {
+        return false;
+    }
+
+    $configuredEmails = $_ENV['DEMO_EMAILS'] ?? 'admin@admin.com,correo@correo.com';
+    $demoEmails = array_filter(array_map('trim', explode(',', $configuredEmails)));
+    $email = strtolower(trim($_SESSION['email']));
+
+    return in_array($email, array_map('strtolower', $demoEmails), true);
+}
