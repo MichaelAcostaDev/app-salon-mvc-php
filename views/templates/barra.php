@@ -10,9 +10,7 @@
     <div class="barra-servicios">
         <a href="/admin" class="boton">Ver sitas</a>
         <a href="/servicios" class="boton">Ver servicios</a>
-        <?php if (!isDemoAccount()) { ?>
-            <a href="/servicios/crear" class="boton">Nuevo servicio</a>
-        <?php } ?>
+        <a href="/servicios/crear" class="boton">Nuevo servicio</a>
     </div>
 
 <?php } ?>

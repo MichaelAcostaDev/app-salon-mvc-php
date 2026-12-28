@@ -54,7 +54,23 @@ Password: password
 
 These accounts are available for testing the live application.
 
-> The demo accounts have read-only permissions. They cannot create or delete appointments and cannot create, update, or delete services.
+Demo accounts have the same application permissions as regular users and administrators.
+
+## 📌 Private Accounts
+
+### 🤵 Administrator
+
+```text
+Email: admin2@admin.com
+Password: adminpassword2
+```
+
+### 🙍 User
+
+```text
+Email: correo2@correo.com
+Password: password2
+```
 
 ## 🚀 Installation
 
@@ -95,9 +111,6 @@ EMAIL_USER=user@example.com
 EMAIL_PASS=your-email-password
 
 APP_URL=http://localhost:3000
-
-# Comma-separated emails that will receive read-only demo permissions
-DEMO_EMAILS=admin@admin.com,correo@correo.com
 ```
 
 Create the `app_salon` database and import the project's SQL schema before starting the application. The database credentials must match `includes/.env`.
@@ -125,6 +138,14 @@ php -S localhost:3000 -t public
 ```
 
 Open `http://localhost:3000` in your browser.
+
+### 6. Create the private demo accounts
+
+To create or update `admin2@admin.com` and `correo2@correo.com` in the configured database:
+
+```bash
+php scripts/crear-cuentas.php
+```
 
 ## 🧑‍💻 Author
 

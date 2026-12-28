@@ -27,11 +27,6 @@ class ServicioController
         session_start();
 
         isAdmin();
-        if (isDemoAccount()) {
-            http_response_code(403);
-            echo 'Las cuentas demo no pueden crear servicios.';
-            return;
-        }
 
         $servicio = new Servicio;
         $alertas = [];
@@ -59,11 +54,6 @@ class ServicioController
         session_start();
 
         isAdmin();
-        if (isDemoAccount()) {
-            http_response_code(403);
-            echo 'Las cuentas demo no pueden actualizar servicios.';
-            return;
-        }
 
         if (!is_numeric($_GET['id'])) return;
         $servicio = Servicio::find($_GET['id']);
@@ -91,11 +81,6 @@ class ServicioController
     {
         session_start();
         isAdmin();
-        if (isDemoAccount()) {
-            http_response_code(403);
-            echo 'Las cuentas demo no pueden eliminar servicios.';
-            return;
-        }
 
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $id = $_POST['id'];

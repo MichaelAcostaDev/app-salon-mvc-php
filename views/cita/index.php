@@ -6,9 +6,6 @@ include_once __DIR__ . '/../templates/barra.php';
 ?>
 
 <div id="app">
-    <?php if (isDemoAccount()) { ?>
-        <div class="alerta error">Esta cuenta demo tiene acceso de solo lectura. No puede crear ni eliminar citas.</div>
-    <?php } else { ?>
 
     <nav class="tabs">
         <button class="actual" type="button" data-paso="1">Servicios</button>
@@ -59,12 +56,11 @@ include_once __DIR__ . '/../templates/barra.php';
             id="siguiente"
             class="boton">Siguiente &raquo;</button>
     </div>
-    <?php } ?>
 
 </div>
 
 <?php
-$script = isDemoAccount() ? "" : "
+$script = "
     <script src='https://cdn.jsdelivr.net/npm/sweetalert2@11'></script>
     <script src='/build/js/app.js'></script>
 ";

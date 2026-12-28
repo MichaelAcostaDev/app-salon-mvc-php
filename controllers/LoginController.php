@@ -33,7 +33,6 @@ class LoginController
                         $_SESSION['nombre'] = $usuario->nombre . " " . $usuario->apellido;
                         $_SESSION['email'] = $usuario->email;
                         $_SESSION['login'] = true;
-                        $_SESSION['demo'] = isDemoAccount();
 
                         //Redireccionamiento
                         if ($usuario->admin === "1") {
