@@ -56,22 +56,6 @@ These accounts are available for testing the live application.
 
 Demo accounts have the same application permissions as regular users and administrators.
 
-## 📌 Private Accounts
-
-### 🤵 Administrator
-
-```text
-Email: admin2@admin.com
-Password: adminpassword2
-```
-
-### 🙍 User
-
-```text
-Email: correo2@correo.com
-Password: password2
-```
-
 ## 🚀 Installation
 
 ### Requirements
@@ -138,14 +122,6 @@ php -S localhost:3000 -t public
 ```
 
 Open `http://localhost:3000` in your browser.
-
-### 6. Create the private demo accounts
-
-To create or update `admin2@admin.com` and `correo2@correo.com` in the configured database:
-
-```bash
-php scripts/crear-cuentas.php
-```
 
 ## 🧑‍💻 Author
 
